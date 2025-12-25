@@ -5,6 +5,12 @@ from .serializers import EventSerializer, AlertSerializer
 from .permissions import IsAdmin
 
 
+
+
+def home(request):
+    return render(request, "home.html")
+
+
 class EventCreateAPIView(generics.CreateAPIView):
     queryset = Event.objects.all()
     serializer_class = EventSerializer
