@@ -3,7 +3,7 @@ from rest_framework.permissions import IsAuthenticated
 from .models import Event, Alert
 from .serializers import EventSerializer, AlertSerializer
 from .permissions import IsAdmin
-
+from django.shortcuts import render
 
 
 
